@@ -1,0 +1,3 @@
+# Preserve the exact bytes covered by the original checksum manifest.
+* text=auto eol=lf
+companion/** -text !eol

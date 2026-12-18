@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the version of this software used in your analysis."
+type: software
+title: "Landsat thermal radiance and lithological survey selection (verification software and aggregate data)"
+version: "1.0.0"
+authors:
+  - family-names: "Xu"
+    given-names: "Yongcheng"
+repository-code: "https://github.com/bear0range/landsat-thermal-lithology"
+abstract: "Python scripts and summary tables for the retrospective analysis of Landsat thermal radiance and lithological survey selection in Australia and Brazil. The scripts enumerate 120 assignments at five synthetic sites, check aggregate calculations and reconstruct the Australian LightGBM example in Table 6. Station coordinates, fitted classifiers and the inputs required to regenerate site-level permutations are held separately under the applicable source terms."
+license: "MIT"
+keywords:
+  - "Landsat"
+  - "thermal radiance"
+  - "lithology"
+  - "survey selection"
+  - "spatial validation"
