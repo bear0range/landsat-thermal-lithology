@@ -1,5 +1,9 @@
 # Release history
 
+## 1.0.1
+
+This release updates the citation metadata for archiving. The Python scripts remain under MIT. The original documentation and aggregate tables are covered by CC BY 4.0 within the scope of the author’s rights. All scripts and the 26 companion files are byte-for-byte identical to version 1.0.0.
+
 ## 1.0.0
 
 This release includes a five-site example and verification scripts for the Australian and Brazilian analyses. [table6.py](table6.py) rebuilds the survey comparison from the aggregate files. The 26 files under [companion](companion/) retain their original names, contents and line endings.

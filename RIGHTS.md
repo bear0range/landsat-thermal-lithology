@@ -1,4 +1,4 @@
-# Rights and attribution for version 1.0.0
+# Rights and attribution for version 1.0.1
 
 © 2026 Xu Yongcheng. The following terms also cover the corresponding files distributed in Survey_companion.zip.
 
@@ -10,7 +10,7 @@ The [MIT License](LICENSE) applies to table6.py, companion/window.py and compani
 
 The author’s original documentation and aggregate tables are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) to the extent that the author holds the relevant rights. Give appropriate credit, provide a link to the licence and indicate changes. A suggested attribution follows.
 
-> Xu Yongcheng. Landsat thermal radiance and lithological survey selection (verification software and aggregate data), version 1.0.0. https://github.com/bear0range/landsat-thermal-lithology/releases/tag/v1.0.0. Original documentation and aggregate tables under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+> Xu Yongcheng. Landsat thermal radiance and lithological survey selection (verification software and aggregate data), version 1.0.1. https://github.com/bear0range/landsat-thermal-lithology/releases/tag/v1.0.1. Original documentation and aggregate tables under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 ## Source materials and other rights
 

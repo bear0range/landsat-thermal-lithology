@@ -49,7 +49,7 @@ These checks cover arithmetic on the supplied summaries and the synthetic experi
 
 ## Citation and reuse
 
-Xu, Y. Landsat thermal radiance and lithological survey selection (verification software and aggregate data). Version 1.0.0. [GitHub release v1.0.0](https://github.com/bear0range/landsat-thermal-lithology/releases/tag/v1.0.0).
+Xu, Y. Landsat thermal radiance and lithological survey selection (verification software and aggregate data). Version 1.0.1. [GitHub release v1.0.1](https://github.com/bear0range/landsat-thermal-lithology/releases/tag/v1.0.1).
 
 For an archived copy, cite the DOI of the version you used if available. The [citation metadata](CITATION.cff) identifies the software release.
 
